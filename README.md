@@ -192,5 +192,5 @@ docker compose up -d
 | 👤 이름 | 권성애 (백엔드 웹 개발자) |
 | ✉️ 이메일 | rnjstjddo88@naver.com |
 | 📁 포트폴리오 | https://portfolio.trave2026.kro.kr |
-| 👥 팀 프로젝트 — 국내여행 소개 및 가이드예약결제 (GitHub) | https://github.com/sungaekwon/travel.git |
+| 👥 팀 프로젝트 — 국내여행 소개 및 가이드예약결제 (GitHub) | https://github.com/sungaekwon/travel |
 | 🌐 팀 프로젝트 — 국내여행 소개 및 가이드예약결제 (사이트) | https://trave2026.kro.kr/travel |
