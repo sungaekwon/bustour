@@ -1,2 +1,15 @@
+// [추가]2026.12.02권성애 — 플러그인과 플러그인이 쓰는 라이브러리를 Maven Central 에서도 찾게 함
+//   (GitHub 빌드에서 plugins.gradle.org 한 곳만 보다가 spring-boot-loader-tools 를 못 찾아 실패)
+pluginManagement {
+    repositories {
+        mavenCentral()          // 스프링 부트 라이브러리가 있는 곳
+        gradlePluginPortal()    // 원래 찾던 곳
+    }
+}
+
+// 프로젝트 이름 (기존 줄 그대로)
+rootProject.name = 'bustour'
+
 // 프로젝트 이름 (인텔리제이 프로젝트 창, jar 파일 이름 bustour-0.0.1-SNAPSHOT.jar 에 쓰임)
 rootProject.name = 'bustour'
+

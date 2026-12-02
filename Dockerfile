@@ -42,7 +42,11 @@ RUN sed -i 's/\r$//' gradlew && chmod +x gradlew
 # (3) 라이브러리만 미리 받기 (캐시용 층)
 #   --no-daemon : 한 번 쓰고 끝나는 빌드라 Gradle 데몬(상주 프로세스)을 띄우지 않음
 #   || true     : 여기서 실패해도 다음 단계 bootJar 에서 다시 받으니 멈추지 않게
-RUN ./gradlew dependencies --no-daemon > /dev/null 2>&1 || true
+# RUN ./gradlew dependencies --no-daemon > /dev/null 2>&1 || true
+
+# (3) 라이브러리만 미리 받기 (캐시용 층)
+#   [추가]2026.12.02권성애 — 실패를 숨기지 않음: -q 로 진행 출력만 줄이고, 다운로드 실패면 여기서 바로 멈추고 오류를 보여 줌
+RUN ./gradlew dependencies --no-daemon -q
 
 # (4) 소스 복사 후 실행 가능한 jar 만들기
 #   bootJar  : 스프링 부트 실행 jar (내장 톰캣 + 라이브러리 전부 포함) → build/libs/bustour-0.0.1-SNAPSHOT.jar
